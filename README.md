@@ -247,5 +247,5 @@ The broader objective is to move from generalised marketing approaches towards d
 
 **Tools:** Microsoft Excel | Power BI | Python (Planned)
 
-**Author:** Emmanuel Olotu
+**Author:** Adetosoye Samuel Oluwaseyi
 
