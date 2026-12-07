@@ -251,3 +251,5 @@ The broader objective is to move from generalised marketing approaches towards d
 
 **Author:** Adetosoye Samuel Oluwaseyi
 
+
+I am open to collaboration on data analysis, statistical analysis, and visualization-related projects. You can reach me via email: [adetosoyesamuel@gmail.com]
