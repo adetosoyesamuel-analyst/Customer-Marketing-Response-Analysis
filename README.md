@@ -3,7 +3,7 @@
 
 ### A Data Analytics Project Supporting a Year-End Gold Membership Marketing Campaign
 
-![Project Status](https://img.shields.io/badge/Project-Completed%20Analysis%20in%20Progress-blue)
+
 ![Excel](https://img.shields.io/badge/Tool-Microsoft%20Excel-green)
 ![Power BI](https://img.shields.io/badge/Tool-Power%20BI-yellow)
 ![Data Analytics](https://img.shields.io/badge/Domain-Data%20Analytics-purple)
