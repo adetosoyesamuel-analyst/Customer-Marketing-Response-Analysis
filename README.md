@@ -3,6 +3,8 @@
 
 ### A Data Analytics Project Supporting a Year-End Gold Membership Marketing Campaign
 
+<img width="922" height="333" alt="images" src="https://github.com/user-attachments/assets/9bd6c9ca-7d73-40aa-b74b-63fdf3772567" />
+
 
 ![Excel](https://img.shields.io/badge/Tool-Microsoft%20Excel-green)
 ![Power BI](https://img.shields.io/badge/Tool-Power%20BI-yellow)
